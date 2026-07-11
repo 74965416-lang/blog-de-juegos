@@ -1,126 +1,432 @@
 <!DOCTYPE html>
 <html lang="es">
+
 <head>
+
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>GameZone Blog</title>
+
+    <title>GameZone Blog | Inicio</title>
+
+    <meta name="description"
+        content="Blog dedicado al mundo de los videojuegos. Noticias, análisis, guías y recomendaciones para gamers.">
+
     <link rel="stylesheet" href="style.css">
+
+    <link rel="icon" href="img/logo.png">
+
+    
+
 </head>
+
 <body>
 
-    <header id="inicio">
-        <div class="logo">
-            <h1>🎮 GameZone Blog</h1>
+    <script src="script.js" type="text/javascript"></script>
+
+    <!--================ HEADER ================-->
+
+    <header class="header" id="inicio">
+
+        <div class="contenedor">
+
+            <div class="logo">
+
+                <h1>🎮 GameZone Blog</h1>
+
+                <p>Noticias, Reviews y Guías del mundo gamer</p>
+
+            </div>
+
         </div>
-        <p>Tu espacio para descubrir noticias, análisis y tendencias del mundo gamer.</p>
+
     </header>
 
+    <!--================ NAVBAR ================-->
+
     <nav class="navbar">
-        <ul>
-            <li><a href="#inicio">Inicio</a></li>
-            <li><a href="#noticias">Noticias</a></li>
-            <li><a href="#reviews">Reviews</a></li>
-            <li><a href="#guias">Guías</a></li>
-            <li><a href="#contacto">Contacto</a></li>
-        </ul>
+
+        <div class="contenedor">
+
+            <ul>
+
+                <li><a href="index.html" class="activo">Inicio</a></li>
+
+                <li><a href="noticias.html">Noticias</a></li>
+
+                <li><a href="reviews.html">Reviews</a></li>
+
+                <li><a href="contacto.html">Contacto</a></li>
+
+                <li><a href="#acerca">Acerca de</a></li>
+
+            </ul>
+
+        </div>
+
     </nav>
+
+    <!--================ MAIN ================-->
 
     <main>
 
+        <!--================ HERO ================-->
+
         <section class="hero">
-            <div class="contenido">
-                <h2>Bienvenido a GameZone</h2>
+
+            <div class="hero-texto">
+
+                <h2>Bienvenido a GameZone Blog</h2>
+
                 <p>
-                    En este blog encontrarás las últimas novedades de la industria de los videojuegos,
-                    análisis de lanzamientos, recomendaciones y contenido exclusivo para jugadores
-                    de todas las plataformas.
+
+                    Descubre las últimas noticias del mundo gamer,
+
+                    análisis completos, recomendaciones y guías para tus
+
+                    videojuegos favoritos.
+
                 </p>
+
+                <a href="reviews.html" class="boton">
+                    Ver Reviews
+                </a>
+
             </div>
+
         </section>
 
-        <section id="souls" class="souls-section">
-    <h2>⚔️ Saga Soulsborne Destacada</h2>
+        <!--================ DESTACADOS ================-->
 
-    <div class="slider">
+        <section class="destacados">
 
-        <div class="game-card">
-            <img src="https://assets.nintendo.com/image/upload/c_fill,w_1200/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000008122/453d17f26995df6bd67d698c90ba2fd27157a61875e1a9730545da23474c6aaf" alt="Dark Souls">
-            <h3>Dark Souls Remastered</h3>
-            <p>
-                Considerado uno de los videojuegos más influyentes de la historia.
-                Destaca por su dificultad, exploración y narrativa ambiental.
-            </p>
-        </div>
+            <div class="contenedor">
 
-        <div class="game-card">
-            <img src="https://static.wikia.nocookie.net/dark-souls/images/b/b8/Dark_Souls_III_Portada.jpg/revision/latest?cb=20160801022125&path-prefix=es" alt="Dark Souls 3">
-            <h3>Dark Souls III</h3>
-            <p>
-                La culminación de la trilogía Souls con combates rápidos,
-                jefes memorables y escenarios impresionantes.
-            </p>
-        </div>
+                <h2>🔥 Contenido Destacado</h2>
 
-        <div class="game-card">
-            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQSib0gKESlWtYAgNWzUa5owOZE21LlhDBp3A&s" alt="Bloodborne">
-            <h3>Bloodborne</h3>
-            <p>
-                Una experiencia gótica exclusiva de PlayStation que premia
-                la agresividad y la habilidad del jugador.
-            </p>
-        </div>
+                <div class="grid">
 
-        <div class="game-card">
-            <img src="https://i0.wp.com/www.gamerfocus.co/wp-content/uploads/2019/04/Sekiro%E2%84%A2_-Shadows-Die-Twice_20190330154841.jpg?fit=1920%2C1080&ssl=1" alt="Sekiro">
-            <h3>Sekiro</h3>
-            <p>
-                Ambientado en el Japón feudal, ofrece un sistema de combate
-                basado en reflejos y precisión.
-            </p>
-        </div>
+                    <article class="card">
 
-        <div class="game-card">
-            <img src="https://flowgames.gg/wp-content/uploads/2023/07/9edf816d-5625-45d2-9ef6-8b2ae65bb7eaCover_Elder-Ring.webp" alt="Elden Ring">
-            <h3>Elden Ring</h3>
-            <p>
-                Mundo abierto desarrollado por FromSoftware que combina
-                exploración, libertad y desafiantes enfrentamientos.
-            </p>
-        </div>
+                        <h3>📰 Noticias</h3>
 
-    </div>
-</section>
+                        <p>
 
-        <section id="noticias" class="card">
-            <h3>📰 Noticias Gamer</h3>
-            <p>
-                Mantente informado sobre los anuncios más importantes, actualizaciones,
-                eventos y lanzamientos de videojuegos.
-            </p>
+                            Mantente informado sobre anuncios,
+
+                            eventos, actualizaciones y próximos
+
+                            lanzamientos.
+
+                        </p>
+
+                        <a href="noticias.html" class="btn-card">
+
+                            Leer más
+
+                        </a>
+
+                    </article>
+
+                    <article class="card">
+
+                        <h3>⭐ Reviews</h3>
+
+                        <p>
+
+                            Analizamos gráficos,
+
+                            jugabilidad, historia,
+
+                            rendimiento y dificultad.
+
+                        </p>
+
+                        <a href="reviews.html" class="btn-card">
+
+                            Ver Reviews
+
+                        </a>
+
+                    </article>
+
+                    <article class="card">
+
+                        <h3>🎯 Guías</h3>
+
+                        <p>
+
+                            Aprende estrategias,
+
+                            builds y consejos
+
+                            para mejorar tu experiencia.
+
+                        </p>
+
+                        <a href="contacto.html" class="btn-card">
+
+                            Más información
+
+                        </a>
+
+                    </article>
+
+                </div>
+
+            </div>
+
         </section>
 
-        <section id="reviews" class="card">
-            <h3>⭐ Reviews</h3>
-            <p>
-                Análisis detallados de los videojuegos más populares, evaluando jugabilidad,
-                gráficos, historia y experiencia del usuario.
-            </p>
+        <!--================ SOULSBORNE ================-->
+
+        <section class="souls-section">
+
+            <div class="contenedor">
+
+                <h2>⚔ Saga Soulsborne</h2>
+
+                <p class="descripcion">
+
+                    Una selección de los videojuegos más representativos
+
+                    desarrollados por FromSoftware.
+
+                </p>
+
+                <div class="slider">
+
+                    <article class="game-card">
+
+                        <img src="imagenes index/darksoul.jpg" alt="Dark Souls">
+
+                        <h3>Dark Souls Remastered</h3>
+
+                        <p>
+
+                            El clásico que revolucionó el género RPG de acción
+                            gracias a su dificultad, exploración y narrativa.
+
+                        </p>
+
+                        <a href="reviews.html" class="btn-card">
+
+                            Leer Review
+
+                        </a>
+
+                    </article>
+
+                    <article class="game-card">
+
+                        <img src="imagenes index/Dark_Souls_III.jpg" alt="Dark Souls III">
+
+                        <h3>Dark Souls III</h3>
+
+                        <p>
+
+                            Un cierre épico para la trilogía con jefes memorables,
+                            excelente apartado artístico y gran jugabilidad.
+
+                        </p>
+
+                        <a href="reviews.html" class="btn-card">
+
+                            Leer Review
+
+                        </a>
+
+                    </article>
+
+                    <article class="game-card">
+
+                        <img src="imagenes index/bloodborne.jpg" alt="Bloodborne">
+
+                        <h3>Bloodborne</h3>
+
+                        <p>
+
+                            Exclusivo de PlayStation que apuesta por un combate
+                            agresivo y una ambientación inspirada en el horror.
+
+                        </p>
+
+                        <a href="reviews.html" class="btn-card">
+
+                            Leer Review
+
+                        </a>
+
+                    </article>
+
+                    <article class="game-card">
+
+                        <img src="imagenes index/sekiro.jpg" alt="Sekiro">
+
+                        <h3>Sekiro</h3>
+
+                        <p>
+
+                            Un desafiante juego de acción basado en reflejos,
+                            precisión y enfrentamientos con katanas.
+
+                        </p>
+
+                        <a href="reviews.html" class="btn-card">
+
+                            Leer Review
+
+                        </a>
+
+                    </article>
+
+                    <article class="game-card">
+
+                        <img src="imagenes index/Elder-Ring.jpg" alt="Elden Ring">
+
+                        <h3>Elden Ring</h3>
+
+                        <p>
+
+                            Mundo abierto desarrollado por FromSoftware
+                            junto con George R. R. Martin.
+
+                        </p>
+
+                        <a href="reviews.html" class="btn-card">
+
+                            Leer Review
+
+                        </a>
+
+                    </article>
+
+                </div>
+
+            </div>
+
         </section>
 
-        <section id="guias" class="card">
-            <h3>🎯 Guías y Consejos</h3>
-            <p>
-                Aprende estrategias, trucos y recomendaciones para mejorar tu rendimiento
-                en tus videojuegos favoritos.
-            </p>
+        <!--================ ESTADÍSTICAS ================-->
+
+        <section class="estadisticas">
+
+            <div class="contenedor">
+
+                <div class="estadistica">
+
+                    <h3>+150</h3>
+
+                    <p>Artículos publicados</p>
+
+                </div>
+
+                <div class="estadistica">
+
+                    <h3>+80</h3>
+
+                    <p>Reviews realizadas</p>
+
+                </div>
+
+                <div class="estadistica">
+
+                    <h3>+3000</h3>
+
+                    <p>Lectores mensuales</p>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <!--================ ACERCA ================-->
+
+        <section id="acerca" class="acerca">
+
+            <div class="contenedor">
+
+                <h2>Acerca del Blog</h2>
+
+                <p>
+
+                    GameZone Blog es un proyecto desarrollado con fines académicos
+                    para el curso de Desarrollo Web. Su objetivo es ofrecer un sitio
+                    organizado donde los usuarios puedan encontrar información
+                    actualizada sobre videojuegos, noticias, análisis y contenido
+                    especializado del mundo gamer.
+
+                </p>
+
+            </div>
+
         </section>
 
     </main>
 
-    <footer id="contacto">
-        <p>© 2026 GameZone Blog | Diseño y Desarrollo Web</p>
-        <p>Contacto: gamezoneblog@gmail.com</p>
+    <!--================ FOOTER ================-->
+
+    <footer>
+
+        <div class="contenedor-footer">
+
+            <div>
+
+                <h3>GameZone Blog</h3>
+
+                <p>
+
+                    Proyecto desarrollado para el curso de
+                    Desarrollo Web - ISIL.
+
+                </p>
+
+            </div>
+
+            <div>
+
+                <h3>Enlaces</h3>
+
+                <ul>
+
+                    <li><a href="index.html">Inicio</a></li>
+
+                    <li><a href="noticias.html">Noticias</a></li>
+
+                    <li><a href="reviews.html">Reviews</a></li>
+
+                    <li><a href="contacto.html">Contacto</a></li>
+
+                </ul>
+
+            </div>
+
+            <div>
+
+                <h3>Contacto</h3>
+
+                <p>📧 gamezoneblog@gmail.com</p>
+
+                <p>📍 Lima - Perú</p>
+
+            </div>
+
+        </div>
+
+        <div class="copyright">
+
+            <p>
+
+                © 2026 GameZone Blog | Todos los derechos reservados.
+
+            </p>
+
+        </div>
+
     </footer>
 
+    <script src="js/script.js"></script>
+
 </body>
+
 </html>

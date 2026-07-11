@@ -1,162 +1,1035 @@
-/* Variables CSS */
-:root {
-    --color-principal: #020208;
-    --color-secundario: #1f1f1f;
-    --color-fondo: #365f61;
-    --color-texto: #111010;
-    --color-blanco: #ffffff;
+/*====================================================
+    GAMEZONE BLOG
+    Hoja de estilos principal
+    Curso: Desarrollo Web - ISIL
+====================================================*/
+
+/*======================
+    VARIABLES
+=======================*/
+
+:root{
+
+    --color-principal:#6c2bd9;
+    --color-secundario:#1b1235;
+    --color-fondo:#0f172a;
+    --color-card:#1e293b;
+    --color-texto:#f8fafc;
+    --color-gris:#cbd5e1;
+    --color-detalle:#00d4ff;
+    --color-hover:#8b5cf6;
+    --color-blanco:#ffffff;
+
+    --sombra:0 10px 25px rgba(0,0,0,.35);
+
+    --radio:12px;
+
+    --transicion:.35s;
+
 }
 
-/* Selector general */
-* {
-    margin: 0;
-    padding: 0;
-    box-sizing: border-box;
+/*======================
+RESET
+=======================*/
+
+*{
+
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+
 }
 
-body {
-    font-family: Arial, Helvetica, sans-serif;
-    background-color: var(--color-fondo);
-    color: var(--color-texto);
+html{
+
+    scroll-behavior:smooth;
+
 }
 
-/* Header */
-header {
-    background-color: var(--color-principal);
-    color: var(--color-blanco);
-    text-align: center;
-    padding: 30px;
+body{
+
+    font-family:Arial, Helvetica, sans-serif;
+
+    background:var(--color-fondo);
+
+    color:var(--color-texto);
+
+    line-height:1.7;
+
 }
 
-.logo h1 {
-    margin-bottom: 20px;
+/*======================
+CONTENEDOR
+=======================*/
+
+.contenedor{
+
+    width:90%;
+
+    max-width:1200px;
+
+    margin:auto;
+
 }
 
-/* Navbar */
-.navbar {
-    background-color: var(--color-secundario);
+/*======================
+IMÁGENES
+=======================*/
+
+img{
+
+    width:100%;
+
+    display:block;
+
 }
 
-.navbar ul {
-    list-style: none;
-    display: flex; /* Flexbox */
-    justify-content: center;
+/*======================
+ENLACES
+=======================*/
+
+a{
+
+    text-decoration:none;
+
 }
 
-.navbar li {
-    margin: 15px;
+/*======================
+LISTAS
+=======================*/
+
+ul{
+
+    list-style:none;
+
 }
 
-.navbar a {
-    color: var(--color-blanco);
-    text-decoration: none;
-    font-weight: bold;
+/*==================================================
+HEADER
+===================================================*/
+
+.header{
+
+    background:linear-gradient(135deg,#120b24,#321b65,#5b21b6);
+
+    text-align:center;
+
+    padding:60px 20px;
+
 }
 
-.navbar a:hover {
-    color: #ffd700;
+.logo h1{
+
+    font-size:3rem;
+
+    color:var(--color-blanco);
+
+    margin-bottom:10px;
+
 }
 
-/* Main */
-main {
-    padding: 30px;
+.logo p{
+
+    color:#dbeafe;
+
+    font-size:1.1rem;
+
 }
 
-/* Clase hero */
-.hero {
-    display: flex; /* Flexbox */
-    justify-content: center;
-    align-items: center;
-    text-align: center;
-    min-height: 250px;
-    background-color: var(--color-blanco);
-    margin-bottom: 25px;
-    border-radius: 10px;
-    padding: 20px;
+/*==================================================
+NAVBAR
+===================================================*/
+
+.navbar{
+
+    position:sticky;
+
+    top:0;
+
+    z-index:999;
+
+    background:var(--color-secundario);
+
+    box-shadow:var(--sombra);
+
 }
 
-/* Clase card */
-.card {
-    background-color: var(--color-blanco);
-    margin: 20px 0;
-    padding: 20px;
-    border-left: 5px solid var(--color-principal);
-    border-radius: 8px;
+.navbar ul{
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    flex-wrap:wrap;
+
 }
 
-.card h3 {
-    margin-bottom: 10px;
+.navbar li{
+
+    margin:0 8px;
+
 }
 
-/* Selector por ID */
-#contacto {
-    text-align: center;
+.navbar a{
+
+    display:block;
+
+    color:white;
+
+    padding:18px 18px;
+
+    font-weight:bold;
+
+    transition:var(--transicion);
+
 }
 
-/* Footer */
-footer {
-    background-color: var(--color-secundario);
-    color: var(--color-blanco);
-    padding: 20px;
-    margin-top: 30px;
+.navbar a:hover{
+
+    color:var(--color-detalle);
+
 }
 
-/* Sección Souls */
+.navbar .activo{
 
-.souls-section {
-    margin-top: 40px;
+    color:var(--color-detalle);
+
 }
 
-.souls-section h2 {
-    text-align: center;
-    margin-bottom: 25px;
-    color: var(--color-principal);
+/*==================================================
+HERO
+===================================================*/
+
+.hero{
+
+    min-height:500px;
+
+    background-image:
+
+    linear-gradient(rgba(0,0,0,.55),
+
+    rgba(0,0,0,.70)),
+
+    url("../img/banner.jpg");
+
+    background-size:cover;
+
+    background-position:center;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    text-align:center;
+
+    padding:30px;
+
 }
 
-.slider {
-    display: flex;
-    gap: 20px;
-    overflow-x: auto;
-    scroll-behavior: smooth;
-    padding: 15px;
+.hero-texto{
+
+    max-width:700px;
+
 }
 
-.slider::-webkit-scrollbar {
-    height: 10px;
+.hero h2{
+
+    font-size:3rem;
+
+    margin-bottom:20px;
+
 }
 
-.slider::-webkit-scrollbar-thumb {
-    background: var(--color-principal);
-    border-radius: 20px;
+.hero p{
+
+    font-size:1.2rem;
+
+    margin-bottom:35px;
+
+    color:#e2e8f0;
+
 }
 
-.game-card {
-    min-width: 320px;
-    max-width: 320px;
-    background: white;
-    border-radius: 12px;
-    overflow: hidden;
-    flex-shrink: 0;
-    box-shadow: 0 5px 15px rgba(0,0,0,0.15);
-    transition: 0.3s;
+/*==================================================
+BOTONES
+===================================================*/
+
+.boton{
+
+    display:inline-block;
+
+    background:var(--color-detalle);
+
+    color:#000;
+
+    padding:15px 35px;
+
+    border-radius:50px;
+
+    font-weight:bold;
+
+    transition:var(--transicion);
+
 }
 
-.game-card:hover {
-    transform: translateY(-8px);
+.boton:hover{
+
+    background:#00a8cc;
+
+    transform:translateY(-4px);
+
 }
 
-.game-card img {
-    width: 100%;
-    height: 220px;
-    object-fit: cover;
+.btn-card{
+
+    display:inline-block;
+
+    margin-top:20px;
+
+    background:var(--color-principal);
+
+    color:white;
+
+    padding:10px 20px;
+
+    border-radius:8px;
+
+    transition:var(--transicion);
+
 }
 
-.game-card h3 {
-    padding: 15px 15px 5px;
-    color: var(--color-principal);
+.btn-card:hover{
+
+    background:var(--color-hover);
+
 }
 
-.game-card p {
-    padding: 0 15px 20px;
-    line-height: 1.6;
+/*==================================================
+SECCIONES
+===================================================*/
+
+section{
+
+    padding:70px 0;
+
+}
+
+section h2{
+
+    text-align:center;
+
+    margin-bottom:25px;
+
+    font-size:2rem;
+
+}
+
+/*==================================================
+GRID GENERAL
+===================================================*/
+
+.grid{
+
+    display:grid;
+
+    grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+
+    gap:30px;
+
+}
+
+/*==================================================
+TARJETAS DESTACADAS
+===================================================*/
+
+.destacados{
+
+    background:#111827;
+
+}
+
+.card{
+
+    background:var(--color-card);
+
+    border-radius:var(--radio);
+
+    padding:30px;
+
+    box-shadow:var(--sombra);
+
+    transition:var(--transicion);
+
+    border:1px solid rgba(255,255,255,.05);
+
+}
+
+.card:hover{
+
+    transform:translateY(-10px);
+
+    border-color:var(--color-detalle);
+
+}
+
+.card h3{
+
+    font-size:1.5rem;
+
+    margin-bottom:15px;
+
+    color:var(--color-detalle);
+
+}
+
+.card p{
+
+    color:var(--color-gris);
+
+    margin-bottom:20px;
+
+}
+
+/*==================================================
+SECCIÓN SOULSBORNE
+===================================================*/
+
+.souls-section{
+
+    background:#0f172a;
+
+}
+
+.descripcion{
+
+    text-align:center;
+
+    color:var(--color-gris);
+
+    margin-bottom:40px;
+
+}
+
+/*==================================================
+SLIDER
+===================================================*/
+
+.slider{
+
+    display:flex;
+
+    gap:25px;
+
+    overflow-x:auto;
+
+    scroll-behavior:smooth;
+
+    padding-bottom:20px;
+
+}
+
+.slider::-webkit-scrollbar{
+
+    height:10px;
+
+}
+
+.slider::-webkit-scrollbar-track{
+
+    background:#1f2937;
+
+    border-radius:20px;
+
+}
+
+.slider::-webkit-scrollbar-thumb{
+
+    background:var(--color-principal);
+
+    border-radius:20px;
+
+}
+
+.slider::-webkit-scrollbar-thumb:hover{
+
+    background:var(--color-hover);
+
+}
+
+/*==================================================
+CARDS DE VIDEOJUEGOS
+===================================================*/
+
+.game-card{
+
+    min-width:320px;
+
+    max-width:320px;
+
+    background:var(--color-card);
+
+    border-radius:15px;
+
+    overflow:hidden;
+
+    flex-shrink:0;
+
+    transition:var(--transicion);
+
+    box-shadow:var(--sombra);
+
+    border:1px solid rgba(255,255,255,.05);
+
+}
+
+.game-card:hover{
+
+    transform:translateY(-12px);
+
+}
+
+.game-card img{
+
+    width:100%;
+
+    height:220px;
+
+    object-fit:cover;
+
+}
+
+.game-card h3{
+
+    padding:20px 20px 10px;
+
+    color:var(--color-detalle);
+
+}
+
+.game-card p{
+
+    padding:0 20px;
+
+    color:var(--color-gris);
+
+    min-height:120px;
+
+    line-height:1.7;
+
+}
+
+.game-card .btn-card{
+
+    margin:20px;
+
+}
+
+/*==================================================
+ESTADÍSTICAS
+===================================================*/
+
+.estadisticas{
+
+    background:linear-gradient(90deg,#321b65,#4c1d95);
+
+}
+
+.estadisticas .contenedor{
+
+    display:grid;
+
+    grid-template-columns:repeat(3,1fr);
+
+    gap:30px;
+
+}
+
+.estadistica{
+
+    text-align:center;
+
+    padding:30px;
+
+}
+
+.estadistica h3{
+
+    font-size:3rem;
+
+    color:var(--color-detalle);
+
+}
+
+.estadistica p{
+
+    color:white;
+
+    font-size:1.1rem;
+
+}
+
+/*==================================================
+ACERCA DEL BLOG
+===================================================*/
+
+.acerca{
+
+    background:#111827;
+
+}
+
+.acerca p{
+
+    max-width:900px;
+
+    margin:auto;
+
+    text-align:center;
+
+    color:var(--color-gris);
+
+    font-size:1.05rem;
+
+}
+
+/*==================================================
+TÍTULOS
+===================================================*/
+
+h2{
+
+    color:white;
+
+}
+
+h3{
+
+    color:white;
+
+}
+
+/*==================================================
+FOOTER
+===================================================*/
+
+footer{
+
+    background:#070b14;
+
+    margin-top:60px;
+
+}
+
+.contenedor-footer{
+
+    width:90%;
+
+    max-width:1200px;
+
+    margin:auto;
+
+    display:grid;
+
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+
+    gap:40px;
+
+    padding:60px 0;
+
+}
+
+.contenedor-footer h3{
+
+    margin-bottom:20px;
+
+    color:var(--color-detalle);
+
+}
+
+.contenedor-footer p{
+
+    color:var(--color-gris);
+
+    margin-bottom:10px;
+
+}
+
+.contenedor-footer ul li{
+
+    margin-bottom:12px;
+
+}
+
+.contenedor-footer a{
+
+    color:var(--color-gris);
+
+    transition:var(--transicion);
+
+}
+
+.contenedor-footer a:hover{
+
+    color:var(--color-detalle);
+
+}
+
+.copyright{
+
+    text-align:center;
+
+    border-top:1px solid rgba(255,255,255,.08);
+
+    padding:20px;
+
+    color:#94a3b8;
+
+    font-size:.9rem;
+
+}
+
+/*==================================================
+FORMULARIOS
+===================================================*/
+
+.formulario{
+
+    max-width:700px;
+
+    margin:auto;
+
+    background:var(--color-card);
+
+    padding:40px;
+
+    border-radius:15px;
+
+    box-shadow:var(--sombra);
+
+}
+
+.formulario label{
+
+    display:block;
+
+    margin-bottom:8px;
+
+    font-weight:bold;
+
+}
+
+.formulario input,
+
+.formulario textarea{
+
+    width:100%;
+
+    padding:15px;
+
+    margin-bottom:20px;
+
+    border:none;
+
+    border-radius:8px;
+
+    background:#334155;
+
+    color:white;
+
+    font-size:1rem;
+
+}
+
+.formulario textarea{
+
+    resize:vertical;
+
+    min-height:180px;
+
+}
+
+.formulario input:focus,
+
+.formulario textarea:focus{
+
+    outline:2px solid var(--color-detalle);
+
+}
+
+.formulario button{
+
+    background:var(--color-principal);
+
+    color:white;
+
+    border:none;
+
+    padding:15px 35px;
+
+    border-radius:8px;
+
+    cursor:pointer;
+
+    font-size:1rem;
+
+    transition:var(--transicion);
+
+}
+
+.formulario button:hover{
+
+    background:var(--color-hover);
+
+}
+
+/*==================================================
+TABLAS (Reviews)
+===================================================*/
+
+table{
+
+    width:100%;
+
+    border-collapse:collapse;
+
+    margin-top:30px;
+
+}
+
+th{
+
+    background:var(--color-principal);
+
+    color:white;
+
+    padding:15px;
+
+}
+
+td{
+
+    padding:15px;
+
+    text-align:center;
+
+    border-bottom:1px solid rgba(255,255,255,.08);
+
+    color:var(--color-gris);
+
+}
+
+tr:hover{
+
+    background:#1e293b;
+
+}
+
+/*==================================================
+ANIMACIONES
+===================================================*/
+
+@keyframes aparecer{
+
+    from{
+
+        opacity:0;
+
+        transform:translateY(40px);
+
+    }
+
+    to{
+
+        opacity:1;
+
+        transform:translateY(0);
+
+    }
+
+}
+
+.hero,
+
+.card,
+
+.game-card,
+
+.estadistica,
+
+.acerca{
+
+    animation:aparecer .8s ease;
+
+}
+
+/*==================================================
+BOTÓN VOLVER ARRIBA
+===================================================*/
+
+#volver-arriba{
+
+    position:fixed;
+
+    right:25px;
+
+    bottom:25px;
+
+    width:50px;
+
+    height:50px;
+
+    border-radius:50%;
+
+    background:var(--color-detalle);
+
+    color:black;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    font-size:22px;
+
+    text-decoration:none;
+
+    box-shadow:var(--sombra);
+
+    transition:var(--transicion);
+
+}
+
+#volver-arriba:hover{
+
+    transform:scale(1.1);
+
+}
+
+/*==================================================
+RESPONSIVE TABLET
+===================================================*/
+
+@media(max-width:900px){
+
+.hero h2{
+
+font-size:2.4rem;
+
+}
+
+.estadisticas .contenedor{
+
+grid-template-columns:1fr;
+
+}
+
+.slider{
+
+gap:18px;
+
+}
+
+}
+
+/*==================================================
+RESPONSIVE CELULAR
+===================================================*/
+
+@media(max-width:768px){
+
+.logo h1{
+
+font-size:2.2rem;
+
+}
+
+.hero{
+
+min-height:420px;
+
+padding:40px 20px;
+
+}
+
+.hero h2{
+
+font-size:2rem;
+
+}
+
+.hero p{
+
+font-size:1rem;
+
+}
+
+.navbar ul{
+
+flex-direction:column;
+
+}
+
+.navbar li{
+
+width:100%;
+
+text-align:center;
+
+}
+
+.game-card{
+
+min-width:280px;
+
+}
+
+.formulario{
+
+padding:25px;
+
+}
+
+}
+
+/*==================================================
+MÓVILES PEQUEÑOS
+===================================================*/
+
+@media(max-width:480px){
+
+.hero h2{
+
+font-size:1.7rem;
+
+}
+
+section{
+
+padding:50px 0;
+
+}
+
+.contenedor{
+
+width:95%;
+
+}
+
+.boton{
+
+padding:12px 25px;
+
+}
+
+.btn-card{
+
+padding:10px 18px;
+
+}
+
 }
